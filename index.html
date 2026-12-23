@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RenderLoop Lab — Procedural 3D &amp; Deterministic Visual QA Systems</title>
+  <meta
+    name="description"
+    content="Independent systems research group building procedural 3D rendering automation, deterministic frame-level verification harnesses, and closed-loop visual debugging benchmarks."
+  />
+  <meta property="og:title" content="RenderLoop Lab — Procedural 3D &amp; Deterministic Visual QA Systems" />
+  <meta
+    property="og:description"
+    content="Closed-loop verification harnesses and reproducible benchmarks for autonomous 3D scene synthesis and rendering pipelines."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="RenderLoop Lab Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="5" fill="#111214" />
+            <rect x="6" y="6" width="20" height="20" rx="2" stroke="#F7F7F4" stroke-width="1.8" />
+            <path d="M11 16H21M16 11V21" stroke="#4D7CFF" stroke-width="1.8" stroke-linecap="square" />
+            <circle cx="16" cy="16" r="2.2" fill="#F7F7F4" />
+          </svg>
+        </span>
+        <span class="brand-name" data-config="labName">RenderLoop Lab</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#research">Research</a>
+        <a href="#pipeline">Verification Loop</a>
+        <a href="#harnesses">Harnesses</a>
+        <a href="#bottlenecks">Bottlenecks</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a
+        class="btn btn-outline btn-sm"
+        data-github-org
+        href="https://github.com/renderloop-lab"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        GitHub Org <span aria-hidden="true">&#8599;</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="eyebrow-text"><span data-config="shortMark">RENDERLOOP // LAB</span> &middot; ANIMATION &amp; 3D PIPELINES</span>
+          </p>
+          <h1>Closed-loop automation for procedural 3D &amp; deterministic render QA.</h1>
+          <p class="lead">
+            We are an independent technical research group building headless rendering pipelines,
+            frame-accurate visual verification harnesses, and structured repair loops for autonomous
+            3D scene synthesis, procedural animation, and multi-pass media production.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#pipeline">Inspect Verification Loop</a>
+            <a
+              class="btn btn-secondary"
+              data-github-org
+              href="https://github.com/renderloop-lab"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Browse GitHub Organization &#8599;
+            </a>
+          </div>
+        </div>
+
+        <aside class="spec-card" aria-label="Lab Technical Profile">
+          <div class="spec-card-header">
+            <span class="mono-label">LAB SPECIFICATION</span>
+            <span class="badge">ACTIVE // 2026</span>
+          </div>
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt>Domain</dt>
+              <dd>3D Scene Synthesis &amp; Render Automation</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Verification</dt>
+              <dd>Integer-Frame &amp; Perceptual Visual QA</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Execution</dt>
+              <dd>Headless CLI &amp; Repair Loops</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Core Stack</dt>
+              <dd>Python &middot; Blender/USD &middot; WebGL &middot; FFmpeg</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Output</dt>
+              <dd>JSON Traces &amp; Frame Diffs</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Research Pillars -->
+    <section id="research" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-index">01 // RESEARCH SCOPE</p>
+          <h2>From open-ended visual prompts to machine-verifiable render artifacts.</h2>
+          <p class="section-desc">
+            Generating a single impressive frame is solved. Keeping geometry, lighting, typography,
+            camera blocking, and frame timing coherent across multi-shot automated builds remains an
+            unsolved systems problem.
+          </p>
+        </div>
+
+        <div class="pillar-grid">
+          <article class="pillar-card">
+            <span class="card-num">01</span>
+            <h3>Procedural 3D &amp; Scene-Graph Synthesis</h3>
+            <p>
+              Programmatic assembly of multi-asset 3D scenes, camera rigs, shaders, and timeline
+              manifests via reproducible Python/USD and headless WebGL/Unreal scripting rather than
+              brittle manual GUI clicks.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="card-num">02</span>
+            <h3>Deterministic Frame-Accurate Render QA</h3>
+            <p>
+              Automated inspection gates enforcing exact integer-frame duration locks, zero black or
+              flash frames, alpha-channel matte integrity, title-safe bounding geometry, and A/V sync
+              tolerances.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="card-num">03</span>
+            <h3>Closed-Loop Critic &amp; Repair Harness</h3>
+            <p>
+              Coupling headless render outputs with deterministic metric extractors and structured
+              JSON diagnostics so long-running coding agents can localize visual regressions and
+              converge autonomously.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="card-num">04</span>
+            <h3>Long-Horizon Failure Taxonomy</h3>
+            <p>
+              Documenting reproducible failure trajectories across multi-hour autonomous editing
+              sessions—specifically coordinate drift, shader compilation loops, and cross-shot
+              continuity regressions.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 5-Stage Pipeline -->
+    <section id="pipeline" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-index">02 // DETERMINISTIC HARNESS ARCHITECTURE</p>
+          <h2>Interactive 5-stage closed-loop verification pipeline.</h2>
+          <p class="section-desc">
+            Every generation or edit pass is scored automatically against deterministic render and
+            continuity invariants. Select a stage to inspect its verification contract and trace schema.
+          </p>
+        </div>
+
+        <div class="pipeline-strip" role="tablist" aria-label="Verification Pipeline Stages">
+          <button
+            class="stage-btn is-active"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            data-stage="spec"
+          >
+            <span class="stage-step">STAGE 01</span>
+            <span class="stage-title">Scene Spec</span>
+          </button>
+          <span class="stage-arrow" aria-hidden="true">&rarr;</span>
+          <button
+            class="stage-btn"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-stage="synth"
+          >
+            <span class="stage-step">STAGE 02</span>
+            <span class="stage-title">Code Synthesis</span>
+          </button>
+          <span class="stage-arrow" aria-hidden="true">&rarr;</span>
+          <button
+            class="stage-btn"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-stage="render"
+          >
+            <span class="stage-step">STAGE 03</span>
+            <span class="stage-title">Headless Render</span>
+          </button>
+          <span class="stage-arrow" aria-hidden="true">&rarr;</span>
+          <button
+            class="stage-btn"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-stage="qa"
+          >
+            <span class="stage-step">STAGE 04</span>
+            <span class="stage-title">Frame-Level QA</span>
+          </button>
+          <span class="stage-arrow" aria-hidden="true">&rarr;</span>
+          <button
+            class="stage-btn"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-stage="repair"
+          >
+            <span class="stage-step">STAGE 05</span>
+            <span class="stage-title">Trace &amp; Repair</span>
+          </button>
+        </div>
+
+        <div class="inspector-grid" role="tabpanel" id="stage-inspector">
+          <div class="inspector-panel">
+            <div class="panel-top">
+              <span class="mono-label" id="stage-code">STAGE 01 // SCENE SPEC</span>
+              <span class="pill" id="stage-gate">GATE: SCHEMA + TIMELINE LOCK</span>
+            </div>
+            <h3 id="stage-heading">Declarative Shot &amp; Constraint Manifest</h3>
+            <p id="stage-summary">
+              Compiles scene topology, camera frustum bounds, asset references, target FPS, and
+              per-shot duration contracts into a versioned JSON/USD manifest before any rendering
+              code executes.
+            </p>
+            <div class="check-block">
+              <p class="mono-label">DETERMINISTIC CHECKS</p>
+              <ul class="check-list" id="stage-checks">
+                <li>Strict integer-frame timeline quantization (zero fractional frame drift)</li>
+                <li>Asset path, resolution, and color-space integrity validation</li>
+                <li>Title-safe and HUD exclusion bounding-box declarations</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="code-panel">
+            <div class="panel-top code-top">
+              <span class="mono-label" id="trace-filename">manifest.contract.json</span>
+              <span class="mono-dim">MACHINE-READABLE TRACE</span>
+            </div>
+            <pre><code id="stage-trace">{
+  "stage": "01_scene_spec",
+  "fps": 24,
+  "resolution": [1920, 1080],
+  "total_frames": 720,
+  "invariants": {
+    "integer_frame_lock": true,
+    "safe_area_margin_px": { "x": 96, "y": 54 },
+    "max_black_frames": 0
+  },
+  "status": "READY_FOR_SYNTHESIS"
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Harnesses -->
+    <section id="harnesses" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-index">03 // EVALUATION HARNESSES</p>
+          <h2>Reproducible testbeds &amp; open specifications.</h2>
+          <p class="section-desc">
+            Our harnesses decouple creative intent from objective pipeline verification so any
+            autonomous coding or multimodal model can be evaluated against pass/fail ground truth.
+          </p>
+        </div>
+
+        <div class="repo-table-wrap">
+          <table class="repo-table">
+            <thead>
+              <tr>
+                <th scope="col">Module</th>
+                <th scope="col">Verification Target</th>
+                <th scope="col">Runtime</th>
+                <th scope="col">Status</th>
+                <th scope="col">Repository</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="mono-strong" data-label="Module" data-repo-name="harness">frame-qa-harness</td>
+                <td data-label="Target">
+                  Automated detection of black frames, cut-boundary flash frames, alpha-fringe
+                  artifacts, layout overflow, and A/V sync drift.
+                </td>
+                <td class="mono-cell" data-label="Runtime">Python / FFmpeg</td>
+                <td data-label="Status"><span class="status-tag">Active Harness</span></td>
+                <td data-label="Repository">
+                  <a
+                    class="table-link"
+                    data-repo-link="harness"
+                    href="https://github.com/renderloop-lab/frame-qa-harness"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View &#8599;
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td class="mono-strong" data-label="Module" data-repo-name="benchmark">renderloop-bench</td>
+                <td data-label="Target">
+                  Multi-step 3D/procedural scene build tasks requiring headless rendering, camera
+                  framing repair, and cross-shot convergence.
+                </td>
+                <td class="mono-cell" data-label="Runtime">Python / Blender / WebGL</td>
+                <td data-label="Status"><span class="status-tag">Benchmark Spec</span></td>
+                <td data-label="Repository">
+                  <a
+                    class="table-link"
+                    data-repo-link="benchmark"
+                    href="https://github.com/renderloop-lab/renderloop-bench"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View &#8599;
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td class="mono-strong" data-label="Module" data-repo-name="sceneDiff">scene-graph-diff</td>
+                <td data-label="Target">
+                  Structural diffing for USD/JSON scene graphs and timeline manifests to catch
+                  unintended state regressions across agent iterations.
+                </td>
+                <td class="mono-cell" data-label="Runtime">Python / JSON Schema</td>
+                <td data-label="Status"><span class="status-tag">Active CLI</span></td>
+                <td data-label="Repository">
+                  <a
+                    class="table-link"
+                    data-repo-link="sceneDiff"
+                    href="https://github.com/renderloop-lab/scene-graph-diff"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View &#8599;
+                  </a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Bottlenecks -->
+    <section id="bottlenecks" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-index">04 // OPEN ENGINEERING CHALLENGES</p>
+          <h2>Where current multi-step coding agents stall.</h2>
+          <p class="section-desc">
+            Three concrete long-horizon failure modes we actively benchmark and want to solve with
+            frontier autonomous engineering models.
+          </p>
+        </div>
+
+        <div class="bottleneck-list">
+          <article class="bottleneck-item">
+            <div class="bottleneck-id">B-01</div>
+            <div class="bottleneck-body">
+              <h3>Spatial &amp; Temporal Continuity Drift Across Edits</h3>
+              <p>
+                When repairing a localized lighting, occlusion, or typography defect in shot N,
+                current agents frequently introduce coordinate-frame regressions, altered camera
+                scale, or mismatched framing across adjacent shots.
+              </p>
+            </div>
+          </article>
+
+          <article class="bottleneck-item">
+            <div class="bottleneck-id">B-02</div>
+            <div class="bottleneck-body">
+              <h3>Cyclic Debugging Loops Under Visual Feedback</h3>
+              <p>
+                Agents often oscillate between two competing defects—fixing text clipping breaks
+                object framing, or adjusting shader exposure violates contrast gates—because they
+                fail to reason over global scene constraints across 10+ render iterations.
+              </p>
+            </div>
+          </article>
+
+          <article class="bottleneck-item">
+            <div class="bottleneck-id">B-03</div>
+            <div class="bottleneck-body">
+              <h3>Cross-Tool Pipeline Coupling &amp; Build Recovery</h3>
+              <p>
+                Production visual pipelines span procedural 3D scripts, deterministic frame renderers,
+                transparent compositing passes, and NLE timeline exports (XML/EDL/JSON). Maintaining
+                single-source-of-truth parity across every layer without manual patching remains
+                fragile.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Collaboration -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <p class="eyebrow eyebrow-light">05 // RESEARCH COLLABORATION</p>
+            <h2>Evaluating frontier autonomous models on real rendering pipelines.</h2>
+            <p>
+              We collaborate with model teams and systems researchers on reproducible 3D/media
+              automation benchmarks, structured multi-step failure logs, and deterministic safety
+              boundary testing.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="contact-meta">
+              <span class="mono-label-light" id="contact-channel-label">RESEARCH REPOSITORIES</span>
+              <a
+                class="contact-email"
+                data-contact-email
+                href="https://github.com/renderloop-lab"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                github.com/renderloop-lab
+              </a>
+            </div>
+            <div class="contact-buttons">
+              <a
+                class="btn btn-light"
+                data-github-org
+                href="https://github.com/renderloop-lab"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub Organization &#8599;
+              </a>
+              <a
+                class="btn btn-dark-outline"
+                id="secondary-contact-btn"
+                data-repo-issues
+                href="https://github.com/renderloop-lab/frame-qa-harness/issues"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Benchmark Issues &#8599;
+              </a>
+              <button type="button" class="btn btn-dark-outline" id="copy-email-btn" hidden>
+                Copy Email
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        &copy; <span data-config="year">2026</span>
+        <span data-config="labName">RenderLoop Lab</span> &middot;
+        <span data-config="location">Independent Systems Group</span>
+      </p>
+      <p class="footer-note">Static research specification &middot; Zero tracking &middot; Deterministic builds</p>
+    </div>
+  </footer>
+
+  <script src="./site-config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
