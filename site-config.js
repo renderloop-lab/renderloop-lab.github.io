@@ -8,7 +8,7 @@ window.LAB_CONFIG = {
   shortMark: "RENDERLOOP // LAB",
   tagline: "Procedural 3D synthesis, deterministic render pipelines, and closed-loop visual QA harnesses.",
   githubOrg: "renderloop-lab",
-  contactEmail: "",
+  contactEmail: "founder@renderloop-lab.xyz",
   location: "Independent Systems Group",
   year: "2026",
   repositories: {
